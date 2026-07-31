@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 1: Alterar cor</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+
+   
+
+
+    <main class="card">
+        <h1>Projeto: Alterar cor</h1>
+        
+        <p>Use o seletor abaixo para trocar a cor de fundo da caixa.</p>
+
+        <div class="control-group">
+            <label for="trocarBackground">Escolha uma cor:</label>
+            <!-- Input que dispara a funcao JS ao alterar a cor -->
+            <input type="color" id="trocarBackground" value="#ffffff" oninput="alteraCor()">
+        </div>
+
+        <!-- Elemento que tera a cor de fundo alterada via DOM -->
+        <div id="box"></div>
+
+        <!-- Texto atualizado dinamicamente com a cor selecionada -->
+        <span id="colorCode">Cor atual: #ffffff</span>
+    </main>
+
+    <ul class="ul"></ul>
+
+    <!-- Script responsavel pela manipulacao dos elementos da pagina -->
+    <script src="script.js"></script>
+</body>
+</html>
